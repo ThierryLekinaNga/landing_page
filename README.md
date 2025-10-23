@@ -1,0 +1,1 @@
+The scope of this project is to create an entire web page from a blueprint.
